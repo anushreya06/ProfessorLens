@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "ProfessorLens",
+    "version": "1.0.0",
+    "description": "Integrated professor ratings for GSU course registration.",
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://registration.gosolar.gsu.edu/*"
+            ],
+            "js": ["content.js"],
+            "css": ["content.css"],
+            "run_at": "document_idle"
+        }
+    ]
+}

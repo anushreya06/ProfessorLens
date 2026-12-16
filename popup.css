@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    width: 320px;
+    padding: 16px;
+    background-color: #f4f6fa;
+    color: #17233d;
+}
+
+h1 {
+    color: #2454b8;
+    font-size: 24px;
+}
+
+.card {
+    background-color: white;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+#rating {
+    font-size: 28px;
+    font-weight: bold;
+    color: #198754;
+}
+
+.notice {
+    font-size: 11px;
+    color: #666;
+}

@@ -1,0 +1,76 @@
+.professorlens-button {
+    display: block;
+    margin-top: 5px;
+    padding: 3px 7px;
+    background-color: #eaf0ff;
+    color: #2454b8;
+    border: 1px solid #2454b8;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.professorlens-button:hover {
+    background-color: #2454b8;
+    color: white;
+}
+
+#professorlens-card {
+    width: 350px;
+    max-width: 85vw;
+    padding: 24px;
+    border: none;
+    border-radius: 16px;
+    background-color: white;
+    color: #17233d;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 8px 30px #00000030;
+}
+
+#professorlens-card::backdrop {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+#professorlens-card h2 {
+    color: #2454b8;
+    margin-top: 0;
+}
+
+#pl-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.pl-rating {
+    background-color: #f0f4ff;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 16px 0;
+}
+
+.pl-rating h1 {
+    color: #2454b8;
+    font-size: 36px;
+    margin: 8px 0;
+}
+
+.pl-notice {
+    color: #777;
+    font-size: 12px;
+}
+
+#pl-search {
+    width: 100%;
+    padding: 12px;
+    background-color: #2454b8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
